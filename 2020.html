@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ganadores 2020 — ERIZO AWARDS</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800;900&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body id="top" class="antialiased">
+<header id="navbar" class="fixed top-0 inset-x-0 z-50 border-b border-transparent transition-all duration-300">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 md:h-20 flex items-center justify-between gap-4">
+    <a href="index.html" class="flex items-center gap-2.5 shrink-0 group">
+      <div class="w-9 h-9 rounded-full bg-gradient-to-br from-amber-200 via-amber-500 to-amber-700 p-[1.5px]">
+        <div class="w-full h-full rounded-full bg-neutral-950 flex items-center justify-center">
+          <i data-lucide="trophy" class="w-4 h-4 text-amber-200"></i>
+        </div>
+      </div>
+      <div class="leading-none">
+        <span class="font-display text-base sm:text-lg font-extrabold tracking-wider gold-text block">ERIZO</span>
+        <span class="text-[10px] font-semibold tracking-[0.26em] text-zinc-400 uppercase block">Awards</span>
+      </div>
+    </a>
+    <nav class="hidden md:flex items-center gap-7 text-xs lg:text-sm font-semibold uppercase tracking-wider">
+      <a href="index.html" class="text-zinc-300 hover:text-amber-200 transition-colors">Inicio</a>
+      <div id="yearsDropdown" class="relative">
+        <button id="yearsDropdownBtn" type="button" aria-expanded="false" class="inline-flex items-center gap-1.5 text-amber-200 uppercase tracking-wider transition-colors">
+          Ganadores de años anteriores
+          <i data-lucide="chevron-down" id="yearsChevron" class="w-4 h-4 transition-transform duration-200"></i>
+        </button>
+        <div id="yearsDropdownMenu" class="hidden absolute right-0 mt-3 w-56 rounded-2xl bg-neutral-950/95 border border-amber-500/35 shadow-2xl py-2 backdrop-blur-xl z-50">
+          <a href="2025.html" class="flex items-center justify-between px-4 py-2 text-xs font-bold tracking-wider text-zinc-200 hover:bg-amber-500/15 hover:text-amber-200 transition-colors"><span>Edición 2025</span><span class="text-[10px] text-zinc-500">Octava Edición</span></a>
+          <a href="2024.html" class="flex items-center justify-between px-4 py-2 text-xs font-bold tracking-wider text-zinc-200 hover:bg-amber-500/15 hover:text-amber-200 transition-colors"><span>Edición 2024</span><span class="text-[10px] text-zinc-500">Séptima Edición</span></a>
+          <a href="2023.html" class="flex items-center justify-between px-4 py-2 text-xs font-bold tracking-wider text-zinc-200 hover:bg-amber-500/15 hover:text-amber-200 transition-colors"><span>Edición 2023</span><span class="text-[10px] text-zinc-500">Sexta Edición</span></a>
+          <a href="2022.html" class="flex items-center justify-between px-4 py-2 text-xs font-bold tracking-wider text-zinc-200 hover:bg-amber-500/15 hover:text-amber-200 transition-colors"><span>Edición 2022</span><span class="text-[10px] text-zinc-500">Quinta Edición</span></a>
+          <a href="2021.html" class="flex items-center justify-between px-4 py-2 text-xs font-bold tracking-wider text-zinc-200 hover:bg-amber-500/15 hover:text-amber-200 transition-colors"><span>Edición 2021</span><span class="text-[10px] text-zinc-500">Cuarta Edición</span></a>
+          <a href="2020.html" class="flex items-center justify-between px-4 py-2 text-xs font-bold tracking-wider text-amber-200 bg-amber-500/15 transition-colors"><span>Edición 2020</span><span class="text-[10px] text-zinc-500">Tercera Edición</span></a>
+          <a href="2019.html" class="flex items-center justify-between px-4 py-2 text-xs font-bold tracking-wider text-zinc-200 hover:bg-amber-500/15 hover:text-amber-200 transition-colors"><span>Edición 2019</span><span class="text-[10px] text-zinc-500">Segunda Edición</span></a>
+          <a href="2018.html" class="flex items-center justify-between px-4 py-2 text-xs font-bold tracking-wider text-zinc-200 hover:bg-amber-500/15 hover:text-amber-200 transition-colors"><span>Edición 2018</span><span class="text-[10px] text-zinc-500">Primera Edición</span></a>
+        </div>
+      </div>
+      <a href="ranking.html" class="text-zinc-300 hover:text-amber-200 transition-colors">Ranking Histórico</a>
+    </nav>
+    <button id="mobileMenuBtn" type="button" aria-label="Menú" class="md:hidden p-2 rounded-lg text-zinc-300 hover:text-amber-200">
+      <i data-lucide="menu" class="w-5 h-5"></i>
+    </button>
+  </div>
+  <div id="mobileMenu" class="hidden md:hidden glass border-t border-amber-500/20 px-4 py-4 space-y-1.5 max-h-[80vh] overflow-y-auto">
+    <a href="index.html" class="block px-3 py-2.5 rounded-xl text-sm font-semibold text-zinc-200 hover:bg-neutral-800">Inicio</a>
+    <details class="rounded-xl bg-neutral-900/60 border border-white/5">
+      <summary class="cursor-pointer px-3 py-2.5 flex items-center justify-between text-sm font-semibold text-amber-200">
+        <span>Ganadores de años anteriores</span>
+        <i data-lucide="chevron-down" class="chevron-icon w-4 h-4 transition-transform"></i>
+      </summary>
+      <div class="px-2 pb-2 grid grid-cols-2 gap-1">
+        <a href="2025.html" class="block px-3 py-2 rounded-lg text-xs font-bold text-zinc-300 hover:bg-neutral-800 hover:text-amber-200">2025 · Octava Edición</a>
+        <a href="2024.html" class="block px-3 py-2 rounded-lg text-xs font-bold text-zinc-300 hover:bg-neutral-800 hover:text-amber-200">2024 · Séptima Edición</a>
+        <a href="2023.html" class="block px-3 py-2 rounded-lg text-xs font-bold text-zinc-300 hover:bg-neutral-800 hover:text-amber-200">2023 · Sexta Edición</a>
+        <a href="2022.html" class="block px-3 py-2 rounded-lg text-xs font-bold text-zinc-300 hover:bg-neutral-800 hover:text-amber-200">2022 · Quinta Edición</a>
+        <a href="2021.html" class="block px-3 py-2 rounded-lg text-xs font-bold text-zinc-300 hover:bg-neutral-800 hover:text-amber-200">2021 · Cuarta Edición</a>
+        <a href="2020.html" class="block px-3 py-2 rounded-lg text-xs font-bold text-amber-200 bg-amber-500/15">2020 · Tercera Edición</a>
+        <a href="2019.html" class="block px-3 py-2 rounded-lg text-xs font-bold text-zinc-300 hover:bg-neutral-800 hover:text-amber-200">2019 · Segunda Edición</a>
+        <a href="2018.html" class="block px-3 py-2 rounded-lg text-xs font-bold text-zinc-300 hover:bg-neutral-800 hover:text-amber-200">2018 · Primera Edición</a>
+      </div>
+    </details>
+    <a href="ranking.html" class="block px-3 py-2.5 rounded-xl text-sm font-semibold text-zinc-200 hover:bg-neutral-800">Ranking Histórico</a>
+  </div>
+</header>
+<main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-28 pb-10">
+  <div class="text-center max-w-3xl mx-auto mb-12">
+    <span class="text-xs font-bold uppercase tracking-[0.28em] text-amber-400">Tercera Edición</span>
+    <h1 class="font-display text-3xl sm:text-5xl font-extrabold gold-text mt-2">Ganadores 2020</h1>
+    <p class="text-zinc-400 text-sm sm:text-base mt-3">Todos los premios de la edición 2020. Tocá «Ver palmarés» para consultar el historial completo (2018–2025).</p>
+  </div>
+  <div id="archiveMvpGrid" class="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-4xl mx-auto mb-12"></div>
+  <div class="flex justify-end mb-8">
+    <div class="relative w-full sm:w-72">
+      <i data-lucide="search" class="w-4 h-4 text-zinc-500 absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none"></i>
+      <input id="winnerSearch" type="text" placeholder="Buscar premio o ganador..." class="w-full pl-10 pr-4 py-2.5 rounded-full bg-neutral-900 border border-white/10 text-sm text-white placeholder-zinc-500 focus:outline-none focus:border-amber-400" />
+    </div>
+  </div>
+  <div id="archiveYearGrid" data-year="2020" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-5"></div>
+</main>
+<footer class="border-t border-amber-500/20 bg-neutral-950 py-10 mt-16">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-zinc-500">
+    <div class="flex items-center gap-2">
+      <i data-lucide="trophy" class="w-4 h-4 text-amber-400"></i>
+      <span class="font-display text-sm font-bold gold-text">ERIZO AWARDS</span>
+      <span>· Novena Edición 2026</span>
+    </div>
+    <a href="#top" class="inline-flex items-center gap-1.5 text-zinc-400 hover:text-amber-200">Volver arriba <i data-lucide="arrow-up" class="w-3.5 h-3.5"></i></a>
+  </div>
+</footer>
+<audio id="bgMusic" loop preload="none"><source src="https://files.catbox.moe/2n333a.mp3" type="audio/mpeg" /></audio>
+<button id="musicBtn" type="button" aria-label="Música" class="fixed bottom-5 right-5 z-40 p-3.5 rounded-full btn-gold shadow-2xl flex items-center justify-center">
+  <i id="musicIcon" data-lucide="music" class="w-5 h-5"></i>
+</button>
+<div id="personModal" class="modal-backdrop fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/80 backdrop-blur-sm">
+  <div class="modal-panel w-full max-w-md rounded-3xl bg-neutral-900 border border-amber-500/40 p-6 shadow-2xl">
+    <div class="flex items-center justify-between mb-4">
+      <div class="flex items-center gap-3">
+        <div id="pmInitials" class="w-12 h-12 rounded-2xl bg-gradient-to-br from-amber-100 to-amber-600 text-neutral-950 font-display font-black text-xl flex items-center justify-center">EA</div>
+        <div>
+          <h3 id="pmName" class="font-display text-2xl font-bold gold-text">Nombre</h3>
+          <p id="pmSubtitle" class="text-xs text-zinc-400">Premios en Erizo Awards</p>
+        </div>
+      </div>
+      <button id="closePersonModalBtn" type="button" aria-label="Cerrar" class="p-1.5 rounded-lg text-zinc-400 hover:text-white"><i data-lucide="x" class="w-5 h-5"></i></button>
+    </div>
+    <div id="pmAwardsList" class="space-y-2 max-h-72 overflow-y-auto pr-1"></div>
+  </div>
+</div>
+<script src="js/ranking.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>

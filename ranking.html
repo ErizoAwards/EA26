@@ -34,6 +34,7 @@
           <i data-lucide="chevron-down" id="yearsChevron" class="w-4 h-4 transition-transform duration-200"></i>
         </button>
         <div id="yearsDropdownMenu" class="hidden absolute right-0 mt-3 w-56 rounded-2xl bg-neutral-950/95 border border-amber-500/35 shadow-2xl py-2 backdrop-blur-xl z-50">
+          <a href="2026.html" class="flex items-center justify-between px-4 py-2 text-xs font-bold tracking-wider text-zinc-200 hover:bg-amber-500/15 hover:text-amber-200 transition-colors"><span>Edición 2026</span><span class="text-[10px] text-zinc-500">Novena Edición</span></a>
           <a href="2025.html" class="flex items-center justify-between px-4 py-2 text-xs font-bold tracking-wider text-zinc-200 hover:bg-amber-500/15 hover:text-amber-200 transition-colors"><span>Edición 2025</span><span class="text-[10px] text-zinc-500">Octava Edición</span></a>
           <a href="2024.html" class="flex items-center justify-between px-4 py-2 text-xs font-bold tracking-wider text-zinc-200 hover:bg-amber-500/15 hover:text-amber-200 transition-colors"><span>Edición 2024</span><span class="text-[10px] text-zinc-500">Séptima Edición</span></a>
           <a href="2023.html" class="flex items-center justify-between px-4 py-2 text-xs font-bold tracking-wider text-zinc-200 hover:bg-amber-500/15 hover:text-amber-200 transition-colors"><span>Edición 2023</span><span class="text-[10px] text-zinc-500">Sexta Edición</span></a>
@@ -58,6 +59,7 @@
         <i data-lucide="chevron-down" class="chevron-icon w-4 h-4 transition-transform"></i>
       </summary>
       <div class="px-2 pb-2 grid grid-cols-2 gap-1">
+        <a href="2026.html" class="block px-3 py-2 rounded-lg text-xs font-bold text-zinc-300 hover:bg-neutral-800 hover:text-amber-200">2026 · Novena Edición</a>
         <a href="2025.html" class="block px-3 py-2 rounded-lg text-xs font-bold text-zinc-300 hover:bg-neutral-800 hover:text-amber-200">2025 · Octava Edición</a>
         <a href="2024.html" class="block px-3 py-2 rounded-lg text-xs font-bold text-zinc-300 hover:bg-neutral-800 hover:text-amber-200">2024 · Séptima Edición</a>
         <a href="2023.html" class="block px-3 py-2 rounded-lg text-xs font-bold text-zinc-300 hover:bg-neutral-800 hover:text-amber-200">2023 · Sexta Edición</a>
@@ -74,11 +76,12 @@
 <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-28 pb-10">
   <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-10">
     <div>
-      <span class="text-xs font-bold uppercase tracking-[0.28em] text-amber-400">2018 – 2025 · 242 Premios</span>
+      <span class="text-xs font-bold uppercase tracking-[0.28em] text-amber-400">2018 – 2026 · 302 Premios</span>
       <h1 class="font-display text-3xl sm:text-5xl font-extrabold gold-text mt-2">Ranking Histórico</h1>
     </div>
     <div class="flex flex-wrap items-center gap-1.5 p-1.5 rounded-2xl bg-neutral-900 border border-white/10">
       <button data-mode="all" type="button" class="rank-mode-btn px-3.5 py-2 rounded-xl text-xs font-bold uppercase tracking-wider bg-amber-500 text-neutral-950 transition-all">Todos</button>
+      <button data-mode="2026" type="button" class="rank-mode-btn px-3 py-2 rounded-xl text-xs font-bold text-zinc-400 hover:text-white transition-all">2026</button>
       <button data-mode="2025" type="button" class="rank-mode-btn px-3 py-2 rounded-xl text-xs font-bold text-zinc-400 hover:text-white transition-all">2025</button>
       <button data-mode="2024" type="button" class="rank-mode-btn px-3 py-2 rounded-xl text-xs font-bold text-zinc-400 hover:text-white transition-all">2024</button>
       <button data-mode="2023" type="button" class="rank-mode-btn px-3 py-2 rounded-xl text-xs font-bold text-zinc-400 hover:text-white transition-all">2023</button>
@@ -92,7 +95,7 @@
   <div id="podiumGrid" class="grid grid-cols-1 md:grid-cols-3 gap-5 mb-10"></div>
   <div class="grid grid-cols-1 lg:grid-cols-5 gap-6">
     <div class="lg:col-span-2 p-5 sm:p-6 rounded-3xl gold-card">
-      <h2 id="rankChartTitle" class="font-display text-lg font-bold text-white mb-4">Top Histórico (2018–2025)</h2>
+      <h2 id="rankChartTitle" class="font-display text-lg font-bold text-white mb-4">Top Histórico (2018–2026)</h2>
       <div class="relative h-80 w-full"><canvas id="rankingChart"></canvas></div>
     </div>
     <div class="lg:col-span-3 p-5 sm:p-6 rounded-3xl gold-card">
@@ -110,6 +113,35 @@
       </div>
     </div>
   </div>
+
+  <!-- Filtro histórico por categoría (2018–2026) -->
+  <section id="por-categoria" class="mt-14 pt-12 border-t border-amber-500/20">
+    <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-5 mb-6">
+      <div>
+        <span class="text-xs font-bold uppercase tracking-[0.28em] text-amber-400">Historial por Premio</span>
+        <h2 class="font-display text-2xl sm:text-4xl font-extrabold gold-text mt-1">Ganadores por Categoría</h2>
+        <p class="text-zinc-400 text-xs sm:text-sm mt-2">Elegí una categoría (por ejemplo, <strong class="text-amber-200">Más Linda</strong>) para ver quién la ganó en cada edición.</p>
+      </div>
+      <div class="w-full sm:w-80">
+        <label for="categoryHistorySelect" class="sr-only">Elegir categoría</label>
+        <select id="categoryHistorySelect" class="w-full px-4 py-3 rounded-2xl bg-neutral-900 border border-amber-500/35 text-sm font-semibold text-white focus:outline-none focus:border-amber-300"></select>
+      </div>
+    </div>
+
+    <div id="categoryQuickPills" class="flex flex-wrap gap-2 mb-6">
+      <button type="button" data-catfam="Mejor Integrante" class="cat-hist-pill px-3.5 py-1.5 rounded-full text-xs font-bold bg-amber-500 text-neutral-950 transition-all">Mejor integrante</button>
+      <button type="button" data-catfam="Más Odiados del Grupo" class="cat-hist-pill px-3.5 py-1.5 rounded-full text-xs font-bold bg-neutral-900 text-zinc-300 border border-white/10 hover:border-amber-400/60 transition-all">Más odiados del grupo</button>
+      <button type="button" data-catfam="Más Graciosos" class="cat-hist-pill px-3.5 py-1.5 rounded-full text-xs font-bold bg-neutral-900 text-zinc-300 border border-white/10 hover:border-amber-400/60 transition-all">Más graciosos</button>
+      <button type="button" data-catfam="Mejor Integrante Nuevo" class="cat-hist-pill px-3.5 py-1.5 rounded-full text-xs font-bold bg-neutral-900 text-zinc-300 border border-white/10 hover:border-amber-400/60 transition-all">Mejor integrante nuevo</button>
+      <button type="button" data-catfam="Más Linda" class="cat-hist-pill px-3.5 py-1.5 rounded-full text-xs font-bold bg-neutral-900 text-zinc-300 border border-white/10 hover:border-amber-400/60 transition-all">Más linda</button>
+      <button type="button" data-catfam="Más Lindo" class="cat-hist-pill px-3.5 py-1.5 rounded-full text-xs font-bold bg-neutral-900 text-zinc-300 border border-white/10 hover:border-amber-400/60 transition-all">Más lindo</button>
+      <button type="button" data-catfam="Mejor Pareja" class="cat-hist-pill px-3.5 py-1.5 rounded-full text-xs font-bold bg-neutral-900 text-zinc-300 border border-white/10 hover:border-amber-400/60 transition-all">Mejor pareja</button>
+      <button type="button" data-catfam="Mejor Rivalidad" class="cat-hist-pill px-3.5 py-1.5 rounded-full text-xs font-bold bg-neutral-900 text-zinc-300 border border-white/10 hover:border-amber-400/60 transition-all">Mejor rivalidad</button>
+      <button type="button" data-catfam="Mejor Jugador de Haxball" class="cat-hist-pill px-3.5 py-1.5 rounded-full text-xs font-bold bg-neutral-900 text-zinc-300 border border-white/10 hover:border-amber-400/60 transition-all">Mejor jugador de Haxball</button>
+    </div>
+
+    <div id="categoryHistoryGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4"></div>
+  </section>
 </main>
 <footer class="border-t border-amber-500/20 bg-neutral-950 py-10 mt-16">
   <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-zinc-500">

@@ -23,8 +23,8 @@ const GALLERY_2025 = [
   },
   {
     "cat": "Mejor Evento",
-    "winner": "by ESCOPETA JOHNSON",
-    "person": "ESCOPETA",
+    "winner": "Escopeta Johnson",
+    "person": "ESCOPETA JOHNSON",
     "group": "juegos",
     "img": "https://i.postimg.cc/sfcPyx9T/image.png"
   },
@@ -163,8 +163,8 @@ const GALLERY_2025 = [
   },
   {
     "cat": "Mejor Rivalidad",
-    "winner": "CARO VS. NAHIR",
-    "person": "CARO",
+    "winner": "CARO LAVALLE VS. NAHIR",
+    "person": "CARO LAVALLE",
     "group": "picantes",
     "img": "https://i.postimg.cc/prq1nBw4/image.png"
   },
@@ -212,7 +212,7 @@ const GALLERY_2025 = [
   },
   {
     "cat": "Más Autistas",
-    "winner": "MORRO Y CARO",
+    "winner": "MORRO Y CARO LAVALLE",
     "person": "MORRO",
     "group": "picantes",
     "img": "https://i.postimg.cc/50q4Y6xc/image.png"
@@ -240,8 +240,8 @@ const GALLERY_2025 = [
   },
   {
     "cat": "Más odiada",
-    "winner": "CARO",
-    "person": "CARO",
+    "winner": "CARO LAVALLE",
+    "person": "CARO LAVALLE",
     "group": "picantes",
     "img": "https://i.postimg.cc/DZdvJ82X/image.png"
   },
@@ -503,7 +503,7 @@ const GALLERY_2024 = [
   {
     "cat": "Mejor artista",
     "winner": "Escopeta",
-    "person": "ESCOPETA",
+    "person": "ESCOPETA JOHNSON",
     "group": "otros",
     "img": ""
   },
@@ -634,3 +634,387 @@ function renderGalleryPage(gridId, dataset, labels) {
 
 renderGalleryPage('gallery2025Grid', GALLERY_2025, LABELS_2025);
 renderGalleryPage('gallery2024Grid', GALLERY_2024, LABELS_2024);
+
+
+const GALLERY_2026 = [
+  {
+    "cat": "Mejor Personaje de PES 2013",
+    "winner": "Zeta",
+    "person": "ZETA",
+    "group": "juegos",
+    "img": ""
+  },
+  {
+    "cat": "Mejor Streamer",
+    "winner": "Retortita",
+    "person": "RETORTITA",
+    "group": "juegos",
+    "img": ""
+  },
+  {
+    "cat": "Mejor Hatewatch",
+    "winner": "River 2 - Belgrano 3 (final Apertura)",
+    "person": "RIVER PLATE",
+    "group": "juegos",
+    "img": ""
+  },
+  {
+    "cat": "Mejor Tiktoker",
+    "winner": "Coreanito",
+    "person": "COREANITO",
+    "group": "juegos",
+    "img": ""
+  },
+  {
+    "cat": "Mejor artista musical",
+    "winner": "Escopeta Johnson",
+    "person": "ESCOPETA JOHNSON",
+    "group": "juegos",
+    "img": ""
+  },
+  {
+    "cat": "Peor jugador de Haxball",
+    "winner": "Santa Kroos",
+    "person": "SANTA KROOS",
+    "group": "juegos",
+    "img": ""
+  },
+  {
+    "cat": "Mejor jugador de Haxball",
+    "winner": "H",
+    "person": "JRR",
+    "group": "juegos",
+    "img": ""
+  },
+  {
+    "cat": "Mejor deportista",
+    "winner": "Cande",
+    "person": "CANDE",
+    "group": "juegos",
+    "img": ""
+  },
+  {
+    "cat": "Mejor integrante nuevo",
+    "winner": "La Profe Sil",
+    "person": "LA PROFE SIL",
+    "group": "momentos",
+    "img": ""
+  },
+  {
+    "cat": "Mejor visita",
+    "winner": "Hala",
+    "person": "HALA",
+    "group": "momentos",
+    "img": ""
+  },
+  {
+    "cat": "Mejor extranjero",
+    "winner": "Camipas",
+    "person": "CAMIPAS",
+    "group": "momentos",
+    "img": ""
+  },
+  {
+    "cat": "Mejor Venezolano",
+    "winner": "Zeta",
+    "person": "ZETA",
+    "group": "momentos",
+    "img": ""
+  },
+  {
+    "cat": "Mejor Mascota",
+    "winner": "Vicky Rabanal (Félix)",
+    "person": "VICKY RABANAL",
+    "group": "momentos",
+    "img": ""
+  },
+  {
+    "cat": "Mejor hincha no bover",
+    "winner": "La Profe Sil",
+    "person": "LA PROFE SIL",
+    "group": "momentos",
+    "img": ""
+  },
+  {
+    "cat": "Momento Random (empate)",
+    "winner": "Kev (pesando snacks) / Picles y Caro (el pepinazo)",
+    "person": "KEV",
+    "group": "momentos",
+    "img": ""
+  },
+  {
+    "cat": "F Moment",
+    "winner": "Kev",
+    "person": "KEV",
+    "group": "momentos",
+    "img": ""
+  },
+  {
+    "cat": "Momento incómodo",
+    "winner": "Rusito Assad",
+    "person": "RUSITO ASSAD",
+    "group": "momentos",
+    "img": ""
+  },
+  {
+    "cat": "Mensaje Random",
+    "winner": "Caro Lavalle",
+    "person": "CARO LAVALLE",
+    "group": "momentos",
+    "img": ""
+  },
+  {
+    "cat": "Gaga del año",
+    "winner": "Caro Lavalle",
+    "person": "CARO LAVALLE",
+    "group": "momentos",
+    "img": ""
+  },
+  {
+    "cat": "Momento cute",
+    "winner": "Marina Babina",
+    "person": "MARINA BABINA",
+    "group": "momentos",
+    "img": ""
+  },
+  {
+    "cat": "Mejor Spam",
+    "winner": "H",
+    "person": "JRR",
+    "group": "momentos",
+    "img": ""
+  },
+  {
+    "cat": "Claudia Cardenas Day",
+    "winner": "Kev",
+    "person": "KEV",
+    "group": "momentos",
+    "img": ""
+  },
+  {
+    "cat": "Mejor agresión liviana",
+    "winner": "Lola Domínguez",
+    "person": "LOLA DOMÍNGUEZ",
+    "group": "momentos",
+    "img": ""
+  },
+  {
+    "cat": "Mejor emprendimiento",
+    "winner": "Luciana",
+    "person": "LUCIANA",
+    "group": "momentos",
+    "img": ""
+  },
+  {
+    "cat": "Mejor respuesta",
+    "winner": "Morro",
+    "person": "MORRO",
+    "group": "momentos",
+    "img": ""
+  },
+  {
+    "cat": "Mejor saludo de cumpleaños",
+    "winner": "Claudia Cárdenas",
+    "person": "CLAUDIA CÁRDENAS",
+    "group": "momentos",
+    "img": ""
+  },
+  {
+    "cat": "Mejor rivalidad",
+    "winner": "Caro Lavalle y Lola Domínguez (Caro vs. Lola)",
+    "person": "CARO LAVALLE",
+    "group": "picantes",
+    "img": ""
+  },
+  {
+    "cat": "Fantasma del Año",
+    "winner": "Bruni",
+    "person": "BRUNI",
+    "group": "picantes",
+    "img": ""
+  },
+  {
+    "cat": "ERIZO SEH",
+    "winner": "Rusito Assad",
+    "person": "RUSITO ASSAD",
+    "group": "picantes",
+    "img": ""
+  },
+  {
+    "cat": "Más odiado (no está en el grupo)",
+    "winner": "El ex pelado de la Profe Sil",
+    "person": "EL EX PELADO DE LA PROFE SIL",
+    "group": "picantes",
+    "img": ""
+  },
+  {
+    "cat": "Más querido (no está en el grupo)",
+    "winner": "El padre de Zeta",
+    "person": "EL PADRE DE ZETA",
+    "group": "picantes",
+    "img": ""
+  },
+  {
+    "cat": "Pajerazo del año",
+    "winner": "H",
+    "person": "JRR",
+    "group": "picantes",
+    "img": ""
+  },
+  {
+    "cat": "Pajeraza del año",
+    "winner": "Caro Lavalle",
+    "person": "CARO LAVALLE",
+    "group": "picantes",
+    "img": ""
+  },
+  {
+    "cat": "Más autista masculino",
+    "winner": "Zeta",
+    "person": "ZETA",
+    "group": "picantes",
+    "img": ""
+  },
+  {
+    "cat": "Más autista femenino",
+    "winner": "Caro Lavalle",
+    "person": "CARO LAVALLE",
+    "group": "picantes",
+    "img": ""
+  },
+  {
+    "cat": "Violín del año",
+    "winner": "Zeta",
+    "person": "ZETA",
+    "group": "picantes",
+    "img": ""
+  },
+  {
+    "cat": "Mufasa del año",
+    "winner": "Kev",
+    "person": "KEV",
+    "group": "picantes",
+    "img": ""
+  },
+  {
+    "cat": "Más odiado (empate)",
+    "winner": "Zeta y Wing",
+    "person": "ZETA",
+    "group": "picantes",
+    "img": ""
+  },
+  {
+    "cat": "Más fisura masculino",
+    "winner": "Picles",
+    "person": "PICLES",
+    "group": "picantes",
+    "img": ""
+  },
+  {
+    "cat": "Más fisura femenino",
+    "winner": "Cande",
+    "person": "CANDE",
+    "group": "picantes",
+    "img": ""
+  },
+  {
+    "cat": "Más odiada del grupo",
+    "winner": "Camipas",
+    "person": "CAMIPAS",
+    "group": "picantes",
+    "img": ""
+  },
+  {
+    "cat": "Mejor Flequillo",
+    "winner": "La Profe Sil",
+    "person": "LA PROFE SIL",
+    "group": "amor",
+    "img": ""
+  },
+  {
+    "cat": "Mejor Peinado",
+    "winner": "Picles",
+    "person": "PICLES",
+    "group": "amor",
+    "img": ""
+  },
+  {
+    "cat": "Mejor tren inferior",
+    "winner": "Cande",
+    "person": "CANDE",
+    "group": "amor",
+    "img": ""
+  },
+  {
+    "cat": "Mejor gordo",
+    "winner": "Franco (Samuel Erecto)",
+    "person": "FRANCO (SAMUEL ERECTO)",
+    "group": "amor",
+    "img": ""
+  },
+  {
+    "cat": "Mejor bailarina",
+    "winner": "Camipas",
+    "person": "CAMIPAS",
+    "group": "amor",
+    "img": ""
+  },
+  {
+    "cat": "Mejor pareja",
+    "winner": "Picles y Caro",
+    "person": "PICLES",
+    "group": "amor",
+    "img": ""
+  },
+  {
+    "cat": "Más gracioso",
+    "winner": "Morro",
+    "person": "MORRO",
+    "group": "amor",
+    "img": ""
+  },
+  {
+    "cat": "Más graciosa",
+    "winner": "Cande",
+    "person": "CANDE",
+    "group": "amor",
+    "img": ""
+  },
+  {
+    "cat": "Más linda",
+    "winner": "Luciana",
+    "person": "LUCIANA",
+    "group": "amor",
+    "img": ""
+  },
+  {
+    "cat": "Más lindo",
+    "winner": "Augusto",
+    "person": "AUGUSTO",
+    "group": "amor",
+    "img": ""
+  },
+  {
+    "cat": "Erizo consuelo",
+    "winner": "Delpo",
+    "person": "DELPO",
+    "group": "amor",
+    "img": ""
+  },
+  {
+    "cat": "Erizo consolador",
+    "winner": "Maca",
+    "person": "MACA",
+    "group": "amor",
+    "img": ""
+  }
+];
+
+const LABELS_2026 = {
+  juegos: 'Juegos, Stream y Deporte',
+  momentos: 'Momentos y Comunidad',
+  picantes: 'Premios Picantes',
+  amor: 'Estilo, Amor y Respeto'
+};
+
+renderGalleryPage('gallery2026Grid', GALLERY_2026, LABELS_2026);

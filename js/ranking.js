@@ -1,5 +1,66 @@
-// Erizo Awards — Base de datos histórica (2018–2025) y lógica interactiva
+// Erizo Awards — Base de datos histórica (2018–2026) y lógica interactiva
 const awardsDB = [
+      // 2026
+      { year: 2026, name: "ZETA", cat: "Mejor Personaje de PES 2013" },
+      { year: 2026, name: "RETORTITA", cat: "Mejor Streamer" },
+      { year: 2026, name: "RIVER PLATE", cat: "Mejor Hatewatch (River 2 - Belgrano 3)" },
+      { year: 2026, name: "COREANITO", cat: "Mejor Tiktoker" },
+      { year: 2026, name: "ESCOPETA JOHNSON", cat: "Mejor artista musical" },
+      { year: 2026, name: "SANTA KROOS", cat: "Peor jugador de Haxball" },
+      { year: 2026, name: "JRR", cat: "Mejor jugador de Haxball" },
+      { year: 2026, name: "LA PROFE SIL", cat: "Mejor integrante nuevo" },
+      { year: 2026, name: "HALA", cat: "Mejor visita" },
+      { year: 2026, name: "CAMIPAS", cat: "Mejor extranjero" },
+      { year: 2026, name: "ZETA", cat: "Mejor Venezolano" },
+      { year: 2026, name: "VICKY RABANAL", cat: "Mejor Mascota (Félix)" },
+      { year: 2026, name: "LA PROFE SIL", cat: "Mejor hincha no bover" },
+      { year: 2026, name: "KEV", cat: "Momento Random" },
+      { year: 2026, name: "PICLES", cat: "Momento Random" },
+      { year: 2026, name: "CARO LAVALLE", cat: "Momento Random" },
+      { year: 2026, name: "KEV", cat: "F Moment" },
+      { year: 2026, name: "RUSITO ASSAD", cat: "Momento incomodo" },
+      { year: 2026, name: "CARO LAVALLE", cat: "Mensaje Random" },
+      { year: 2026, name: "CARO LAVALLE", cat: "Gaga del año" },
+      { year: 2026, name: "MARINA BABINA", cat: "Momento cute" },
+      { year: 2026, name: "JRR", cat: "Mejor Spam" },
+      { year: 2026, name: "CARO LAVALLE", cat: "Mejor rivalidad" },
+      { year: 2026, name: "LOLA DOMÍNGUEZ", cat: "Mejor rivalidad" },
+      { year: 2026, name: "BRUNI", cat: "Fantasma del Año" },
+      { year: 2026, name: "KEV", cat: "Claudia Cardenas Day" },
+      { year: 2026, name: "LOLA DOMÍNGUEZ", cat: "Mejor agresión liviana" },
+      { year: 2026, name: "LUCIANA", cat: "Mejor emprendimiento" },
+      { year: 2026, name: "MORRO", cat: "Mejor respuesta" },
+      { year: 2026, name: "CLAUDIA CÁRDENAS", cat: "Mejor saludo de cumpleaños" },
+      { year: 2026, name: "RUSITO ASSAD", cat: "ERIZO SEH" },
+      { year: 2026, name: "EL EX PELADO DE LA PROFE SIL", cat: "Más odiado que no está en el grupo" },
+      { year: 2026, name: "EL PADRE DE ZETA", cat: "Más querido que no está en el grupo" },
+      { year: 2026, name: "JRR", cat: "Pajerazo del año" },
+      { year: 2026, name: "CARO LAVALLE", cat: "Pajeraza del año" },
+      { year: 2026, name: "ZETA", cat: "Más autista masculino" },
+      { year: 2026, name: "CARO LAVALLE", cat: "Más autista femenino" },
+      { year: 2026, name: "ZETA", cat: "Violin del año" },
+      { year: 2026, name: "KEV", cat: "Mufasa del año" },
+      { year: 2026, name: "ZETA", cat: "Más odiado" },
+      { year: 2026, name: "WING", cat: "Más odiado" },
+      { year: 2026, name: "CAMIPAS", cat: "Más odiada del grupo" },
+      { year: 2026, name: "LA PROFE SIL", cat: "Mejor Flequillo" },
+      { year: 2026, name: "PICLES", cat: "Mejor Peinado" },
+      { year: 2026, name: "CANDE", cat: "Mejor tren inferior" },
+      { year: 2026, name: "FRANCO (SAMUEL ERECTO)", cat: "Mejor gordo" },
+      { year: 2026, name: "CAMIPAS", cat: "Mejor bailarina" },
+      { year: 2026, name: "CANDE", cat: "Mejor deportista" },
+      { year: 2026, name: "PICLES", cat: "Mejor pareja" },
+      { year: 2026, name: "CARO LAVALLE", cat: "Mejor pareja" },
+      { year: 2026, name: "MORRO", cat: "Más gracioso" },
+      { year: 2026, name: "CANDE", cat: "Más graciosa" },
+      { year: 2026, name: "LUCIANA", cat: "Más linda" },
+      { year: 2026, name: "AUGUSTO", cat: "Más lindo" },
+      { year: 2026, name: "DELPO", cat: "Erizo consuelo" },
+      { year: 2026, name: "MACA", cat: "Erizo consolador" },
+      { year: 2026, name: "CANDE", cat: "Erizo a la mejor integrante" },
+      { year: 2026, name: "PICLES", cat: "Más fisura masculino" },
+      { year: 2026, name: "CANDE", cat: "Más fisura femenino" },
+      { year: 2026, name: "MORRO", cat: "Erizo al mejor Integrante" },
       // 2025
       { year: 2025, name: "WING", cat: "Mejor Integrante" },
       { year: 2025, name: "MACA", cat: "Mejor Integrante" },
@@ -15,11 +76,11 @@ const awardsDB = [
       { year: 2025, name: "AYOVI", cat: "Mejor Jugador PES 6" },
       { year: 2025, name: "AYOVI", cat: "Mejor Hincha NO Bover" },
       { year: 2025, name: "AYOVI", cat: "F Moment" },
-      { year: 2025, name: "CARO", cat: "Mejor Rivalidad" },
+      { year: 2025, name: "CARO LAVALLE", cat: "Mejor Rivalidad" },
       { year: 2025, name: "NAHIR", cat: "Mejor Rivalidad" },
-      { year: 2025, name: "CARO", cat: "Más Autista" },
+      { year: 2025, name: "CARO LAVALLE", cat: "Más Autista" },
       { year: 2025, name: "MORRO", cat: "Más Autista" },
-      { year: 2025, name: "CARO", cat: "Más Odiada" },
+      { year: 2025, name: "CARO LAVALLE", cat: "Más Odiada" },
       { year: 2025, name: "NAHIR", cat: "Mensaje Random" },
       { year: 2025, name: "NAHIR", cat: "Más Depresiva" },
       { year: 2025, name: "MACA", cat: "Más Graciosa" },
@@ -42,7 +103,7 @@ const awardsDB = [
       { year: 2025, name: "RUSITO ASSAD", cat: "Erizo Consuelo" },
       { year: 2025, name: "PATO", cat: "Más Fisura" },
       { year: 2025, name: "CANDE", cat: "Más Fisura" },
-      { year: 2025, name: "ESCOPETA", cat: "Mejor Evento" },
+      { year: 2025, name: "ESCOPETA JOHNSON", cat: "Mejor Evento" },
       { year: 2025, name: "JAVIERA", cat: "Visita del Año" },
       { year: 2025, name: "SEGUNDO CASTILLO", cat: "Mejor Negro" },
       { year: 2025, name: "ROJAS WALEN", cat: "Más odiado (No grupo)" },
@@ -85,7 +146,7 @@ const awardsDB = [
       { year: 2024, name: "PEDRINHO", cat: "Más querido (No grupo)" },
       { year: 2024, name: "NESTORVIVE", cat: "Más querido (No grupo)" },
       { year: 2024, name: "LANZINI", cat: "Más odiado (No grupo)" },
-      { year: 2024, name: "ESCOPETA", cat: "Mejor artista" },
+      { year: 2024, name: "ESCOPETA JOHNSON", cat: "Mejor artista" },
       { year: 2024, name: "KEV", cat: "Mufasa" },
       { year: 2024, name: "SANGUCHE", cat: "Mejor comida" },
       { year: 2024, name: "JRR", cat: "Erizo consuelo" },
@@ -258,7 +319,7 @@ const AWARDS_2025 = [
       { cat: 'Mejor Jugador Haxball', winners: ['JRR'], group: 'juegos', icon: 'circle-dot' },
       { cat: 'Peor Jugador Haxball', winners: ['AGUATERO'], group: 'juegos', icon: 'alert-circle' },
       { cat: 'Mejor Streamer', winners: ['COREANITO'], group: 'juegos', icon: 'radio' },
-      { cat: 'Mejor Evento', winners: ['ESCOPETA'], group: 'juegos', icon: 'party-popper' },
+      { cat: 'Mejor Evento', winners: ['ESCOPETA JOHNSON'], group: 'juegos', icon: 'party-popper' },
       { cat: 'Mejor Juego', winners: ['PLATO'], group: 'juegos', icon: 'joystick' },
 
       // Inferiores, Momentos y Demás
@@ -276,9 +337,9 @@ const AWARDS_2025 = [
 
       // Premios Picantes, Odio y Demás
       { cat: 'Más Odiado', winners: ['WING'], group: 'picantes', icon: 'thumbs-down' },
-      { cat: 'Más Odiada', winners: ['CARO'], group: 'picantes', icon: 'thumbs-down' },
-      { cat: 'Mejor Rivalidad', winners: ['CARO', 'NAHIR'], group: 'picantes', icon: 'swords' },
-      { cat: 'Más Autista', winners: ['CARO', 'MORRO'], group: 'picantes', icon: 'brain' },
+      { cat: 'Más Odiada', winners: ['CARO LAVALLE'], group: 'picantes', icon: 'thumbs-down' },
+      { cat: 'Mejor Rivalidad', winners: ['CARO LAVALLE', 'NAHIR'], group: 'picantes', icon: 'swords' },
+      { cat: 'Más Autista', winners: ['CARO LAVALLE', 'MORRO'], group: 'picantes', icon: 'brain' },
       { cat: 'Pajeraza', winners: ['JULIETA'], group: 'picantes', icon: 'flame' },
       { cat: 'Pajerazo', winners: ['JRR'], group: 'picantes', icon: 'flame' },
       { cat: 'Más Depresiva', winners: ['NAHIR'], group: 'picantes', icon: 'cloud-rain' },
@@ -366,7 +427,7 @@ const GROUP_LABELS = {
     `).join('');
 
     const chartData = fullList.slice(0, 8);
-    document.getElementById('rankChartTitle').textContent = rankMode === 'all' ? 'Top Histórico (2018–2025)' : `Top Ganadores ${rankMode}`;
+    document.getElementById('rankChartTitle').textContent = rankMode === 'all' ? 'Top Histórico (2018–2026)' : `Top Ganadores ${rankMode}`;
     const ctx = document.getElementById('rankingChart').getContext('2d');
     const labels = chartData.map(x => x.name);
     const values = chartData.map(x => x.count);
@@ -499,5 +560,133 @@ const GROUP_LABELS = {
     });
     document.getElementById('winnerSearch').addEventListener('input', e => { query = e.target.value; render(); });
     render();
+  });
+})();
+
+
+// ---------- Filtro histórico por categoría (ranking.html) ----------
+(function initCategoryHistory() {
+  window.addEventListener('DOMContentLoaded', () => {
+    const selectEl = document.getElementById('categoryHistorySelect');
+    const gridEl = document.getElementById('categoryHistoryGrid');
+    if (!selectEl || !gridEl || typeof awardsDB === 'undefined') return;
+
+    const normLocal = (str) => (typeof normalizeText === 'function')
+      ? normalizeText(str)
+      : String(str).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+
+    const escLocal = (str) => (typeof escapeHtml === 'function')
+      ? escapeHtml(str)
+      : String(str).replace(/[&<>"']/g, m => ({ '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;' }[m]));
+
+    function getCategoryFamily(cat) {
+      const c = normLocal(cat);
+      if (c.includes('mejor integrante nuevo') || c.includes('mejor miembro nuevo')) return 'Mejor Integrante Nuevo';
+      if (c.includes('mejor integrante')) return 'Mejor Integrante';
+      if (c.includes('mas linda')) return 'Más Linda';
+      if (c.includes('mas lindo')) return 'Más Lindo';
+      if (c.includes('mejor pareja') || c.includes('pareja del ano')) return 'Mejor Pareja';
+      if ((c.includes('mas odiado') || c.includes('mas odiada')) && (c.includes('no grupo') || c.includes('no esta en el grupo'))) return 'Más Odiado (no grupo)';
+      if (c.includes('mas odiado') || c.includes('mas odiada')) return 'Más Odiados del Grupo';
+      if (c.includes('mas querido')) return 'Más Querido (no grupo)';
+      if (c.includes('fantasma')) return 'Más Fantasma';
+      if (c.includes('pes 6') || c.includes('jugador pes') || c.includes('pes 2013')) return 'Mejor Jugador / Personaje PES';
+      if (c.includes('peor jugador') && c.includes('hax')) return 'Peor Jugador de Haxball';
+      if (c.includes('mejor jugador') && (c.includes('hax') || c.includes('futsal'))) return 'Mejor Jugador de Haxball';
+      if (c.includes('rivalidad')) return 'Mejor Rivalidad';
+      if (c.includes('f moment')) return 'F Moment';
+      if (c.includes('momento random')) return 'Momento Random';
+      if (c.includes('mensaje random')) return 'Mensaje Random';
+      if (c.includes('spam')) return 'Mejor Spam';
+      if (c.includes('depresiv')) return 'Más Depresivo/a';
+      if (c.includes('mas graciosa') || c.includes('mas gracioso')) return 'Más Graciosos';
+      if (c.includes('pajeraza')) return 'Pajeraza del año';
+      if (c.includes('pajerazo')) return 'Pajerazo del año';
+      if (c.includes('autista')) return 'Más Autista';
+      if (c.includes('mufasa')) return 'Mufasa del año';
+      if (c.includes('erizo consuelo')) return 'Erizo Consuelo';
+      if (c.includes('comida')) return 'Mejor Comida';
+      if (c.includes('streamer')) return 'Mejor Streamer';
+      if (c.includes('visita')) return 'Mejor Visita';
+      if (c.includes('extranjero')) return 'Mejor Extranjero';
+      if (c.includes('hincha no bover')) return 'Mejor Hincha NO Bover';
+      if (c.includes('fisura')) return 'Más Fisura';
+      if (c.includes('respuesta')) return 'Mejor Respuesta';
+      if (c.includes('erizo seh') || c.includes('mas homosexual')) return 'Erizo SEH';
+      if (c.includes('hatewatch')) return 'Mejor Hatewatch';
+      if (c.includes('mascota')) return 'Mejor Mascota';
+      if (c.includes('gasto')) return 'Gasto boludo';
+      if (c.includes('domado')) return 'Domado del año';
+      if (c.includes('mejor juego') || c.includes('juego/app') || c.includes('juego ajeno')) return 'Mejor Juego';
+      return cat;
+    }
+
+    const familyMap = new Map();
+    awardsDB.forEach(a => {
+      const fam = getCategoryFamily(a.cat);
+      if (!familyMap.has(fam)) familyMap.set(fam, []);
+      familyMap.get(fam).push(a);
+    });
+
+    const recurring = Array.from(familyMap.entries())
+      .map(([name, items]) => ({ name, items, years: new Set(items.map(i => i.year)).size }))
+      .filter(f => f.years >= 2)
+      .sort((a, b) => b.years - a.years || a.name.localeCompare(b.name, 'es'));
+
+    let activeCat = 'Mejor Integrante';
+
+    function syncQuickPills() {
+      document.querySelectorAll('.cat-hist-pill').forEach(btn => {
+        const isAct = btn.dataset.catfam === activeCat;
+        btn.className = isAct
+          ? 'cat-hist-pill px-3.5 py-1.5 rounded-full text-xs font-bold bg-amber-500 text-neutral-950 transition-all'
+          : 'cat-hist-pill px-3.5 py-1.5 rounded-full text-xs font-bold bg-neutral-900 text-zinc-300 border border-white/10 hover:border-amber-400/60 transition-all';
+      });
+    }
+
+    function renderCategory(famName) {
+      activeCat = famName;
+      selectEl.value = famName;
+      syncQuickPills();
+
+      const items = (familyMap.get(famName) || []).slice().sort((a, b) => b.year - a.year);
+      const byYear = new Map();
+      items.forEach(it => {
+        if (!byYear.has(it.year)) byYear.set(it.year, []);
+        byYear.get(it.year).push(it);
+      });
+
+      gridEl.innerHTML = Array.from(byYear.entries()).map(([year, list]) => {
+        const winnersHtml = list.map(it => {
+          const displayName = (it.name === 'JRR') ? 'H (JRR)' : it.name;
+          return `<button type="button" data-person="${escLocal(it.name)}" class="view-person-btn inline-flex items-center gap-1.5 px-3 py-1 rounded-xl bg-amber-500/15 border border-amber-500/35 text-xs sm:text-sm font-display font-bold text-amber-100 hover:bg-amber-500/25 hover:text-white transition-colors">${escLocal(displayName)}</button>`;
+        }).join(' ');
+        const subCats = Array.from(new Set(list.map(i => i.cat))).join(' · ');
+        return `
+          <article class="gold-card rounded-2xl p-5 flex flex-col justify-between gap-3">
+            <div class="flex items-center justify-between gap-2">
+              <span class="font-display text-2xl font-black gold-text">${year}</span>
+              <a href="${year}.html" class="text-[11px] font-semibold text-zinc-400 hover:text-amber-200 transition-colors">Ver gala →</a>
+            </div>
+            <div class="flex flex-wrap gap-2">${winnersHtml}</div>
+            <p class="text-[11px] text-zinc-500 leading-snug">${escLocal(subCats)}</p>
+          </article>
+        `;
+      }).join('');
+
+      if (typeof lucide !== 'undefined') lucide.createIcons();
+      gridEl.querySelectorAll('.view-person-btn').forEach(btn => btn.addEventListener('click', () => {
+        if (typeof openPersonModal === 'function') openPersonModal(btn.dataset.person);
+      }));
+    }
+
+    selectEl.innerHTML = recurring.map(f =>
+      `<option value="${escLocal(f.name)}">${escLocal(f.name)} (${f.years} ediciones)</option>`
+    ).join('');
+    selectEl.addEventListener('change', e => renderCategory(e.target.value));
+    document.querySelectorAll('.cat-hist-pill').forEach(btn => {
+      btn.addEventListener('click', () => renderCategory(btn.dataset.catfam));
+    });
+    renderCategory(activeCat);
   });
 })();
